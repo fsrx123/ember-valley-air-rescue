@@ -1,0 +1,11 @@
+/* Ember Valley Air Rescue — full-window canvas shell, warm dusk frame. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #160b12; overflow: hidden; }
+body { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center;
+  background: radial-gradient(120% 90% at 50% 0%, #3a1626 0%, #160b12 70%); }
+#sky { width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16));
+  display: block; background: #2a1220; box-shadow: 0 24px 80px rgba(0,0,0,.65);
+  border-radius: 6px; cursor: crosshair; touch-action: none; }
+#fallback { display: none; color: #ffd9a8; padding: 2rem; text-align: center; }
+noscript + #fallback { display: block; }
